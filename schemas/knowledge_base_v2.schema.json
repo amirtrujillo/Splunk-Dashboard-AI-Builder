@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Splunk Dashboard AI Knowledge Base v2",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "rawQueryCount",
+    "uniqueQueryCount",
+    "queries"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 2
+    },
+    "rawQueryCount": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "uniqueQueryCount": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "duplicatesConsolidated": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "queries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "primaryDomain",
+          "title",
+          "spl",
+          "fingerprint"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "primaryDomain": {
+            "enum": [
+              "Citrix",
+              "Machines",
+              "Applications",
+              "User Sessions",
+              "Browser & Web",
+              "Network",
+              "Security",
+              "Other"
+            ]
+          },
+          "contexts": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "title": {
+            "type": "string"
+          },
+          "metrics": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "useCases": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "entities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "dimensions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "dependencies": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "recommendedVisualizations": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "single",
+                "table",
+                "line",
+                "area",
+                "column",
+                "bar",
+                "pie",
+                "scatter"
+              ]
+            }
+          },
+          "sourceCount": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "qualityScore": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "fingerprint": {
+            "type": "string"
+          },
+          "spl": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

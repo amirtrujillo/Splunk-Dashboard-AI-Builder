@@ -1,0 +1,29 @@
+﻿{
+    "product":  "Splunk Custom Dashboard AI Builder",
+    "repository":  "Splunk-Dashboard-AI-Builder",
+    "repositoryRelationship":  "Standalone repository; separate from ADX-Dashboard-Library",
+    "version":  "1.0.0",
+    "status":  "PRODUCTION_RELEASE",
+    "generatedAt":  "2026-08-16T20:49:48.1528120-04:00",
+    "knowledgeBase":  {
+                          "queryCount":  728,
+                          "resolverTemplateCount":  23,
+                          "portable":  true,
+                          "embedded":  true
+                      },
+    "runtime":  {
+                    "OpenAI_API_required":  false,
+                    "ChatGPT_required":  false,
+                    "Python_required":  false,
+                    "Node_required":  false,
+                    "database_required":  false,
+                    "web_server_required":  false,
+                    "maintainer_source_library_required":  false
+                },
+    "releaseIsolation":  {
+                             "maintainerArtifacts":  0,
+                             "privatePathFindings":  0,
+                             "apiDependencyFindings":  0,
+                             "sanitizedHistoricalFiles":  1
+                         }
+}

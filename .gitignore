@@ -1,0 +1,12 @@
+﻿# Windows
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+
+# Local temporary files
+*.log
+*.tmp
+*.bak

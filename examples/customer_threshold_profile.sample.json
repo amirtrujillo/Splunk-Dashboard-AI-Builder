@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "type": "SplunkDashboardAIBuilderThresholdProfile",
+  "profileName": "Example Production EUC SLA",
+  "thresholds": [
+    {
+      "metric": "CPU",
+      "domain": "Machines",
+      "title": "Production CPU Health",
+      "warning": 70,
+      "critical": 85,
+      "direction": "higher",
+      "aggregation": "p95",
+      "unit": "%",
+      "createKpi": true
+    },
+    {
+      "metric": "ICA RTT",
+      "domain": "Citrix",
+      "title": "ICA Experience SLA",
+      "warning": 150,
+      "critical": 250,
+      "direction": "higher",
+      "aggregation": "p95",
+      "unit": "ms",
+      "createKpi": true
+    },
+    {
+      "metric": "Latency",
+      "domain": "Network",
+      "title": "Network Latency Health",
+      "warning": 100,
+      "critical": 180,
+      "direction": "higher",
+      "aggregation": "p95",
+      "unit": "ms",
+      "createKpi": true
+    },
+    {
+      "metric": "Disk Free Space",
+      "domain": "Machines",
+      "title": "Disk Capacity Health",
+      "warning": 20,
+      "critical": 10,
+      "direction": "lower",
+      "aggregation": "avg",
+      "unit": "%",
+      "createKpi": true
+    }
+  ]
+}

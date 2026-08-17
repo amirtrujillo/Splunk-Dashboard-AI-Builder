@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Splunk Dashboard AI Builder Threshold Profile",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "type",
+    "profileName",
+    "thresholds"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "type": {
+      "const": "SplunkDashboardAIBuilderThresholdProfile"
+    },
+    "profileName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "exportedAt": {
+      "type": "string"
+    },
+    "thresholds": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "metric",
+          "warning",
+          "critical",
+          "direction",
+          "aggregation"
+        ],
+        "properties": {
+          "metric": {
+            "type": "string",
+            "minLength": 1
+          },
+          "domain": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "warning": {
+            "type": "number"
+          },
+          "critical": {
+            "type": "number"
+          },
+          "direction": {
+            "enum": [
+              "higher",
+              "lower"
+            ]
+          },
+          "aggregation": {
+            "enum": [
+              "avg",
+              "max",
+              "p95"
+            ]
+          },
+          "unit": {
+            "type": "string"
+          },
+          "createKpi": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}
