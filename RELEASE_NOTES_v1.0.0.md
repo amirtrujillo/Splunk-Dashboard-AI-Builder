@@ -1,4 +1,4 @@
-﻿# Splunk Dashboard AI Builder v1.0.0
+# Splunk Dashboard AI Builder v1.0.0
 
 First production release of the standalone Splunk Custom Dashboard AI Builder.
 
@@ -8,17 +8,22 @@ First production release of the standalone Splunk Custom Dashboard AI Builder.
 - Manual Domain + Metric dashboard creation
 - Natural-language AI Dashboard Assistant
 - Comparisons, trends, thresholds, Top/Bottom N
-- P95/P99/Avg/Max/Min/Sum/Count
+- P95/P99/Avg/Max/Min/Sum/Count analytics
 - RCA and cross-domain correlation
 - Anomaly and baseline analysis
-- Health scores, SLO compliance and telemetry coverage
+- Machine Health and observability scorecards
+- SLO compliance and telemetry coverage analysis
 - Proactive risk and user/application impact
-- Automatic KPIs and observability scorecards
 - Problem prioritization and persona-aware dashboards
 - Contextual drilldowns and multi-page planning
-- Customer-defined KPI threshold profiles
+- Customer-defined Warning/Critical KPI threshold profiles
 - Splunk Classic Simple XML export
-- Fully local runtime with no OpenAI API dependency
+- Fully local runtime
+
+## Runtime
+
+No OpenAI API, ChatGPT subscription, Python, Node.js, database, web server,
+or private maintainer source library is required.
 
 ## Validation
 
@@ -28,6 +33,7 @@ First production release of the standalone Splunk Custom Dashboard AI Builder.
 - Private/API findings: 0
 - Final real-Splunk smoke test: PASSED
 - Copy XML for Splunk: PASSED
-- Export XML: PASSED
+- Export XML imported into Splunk: PASSED
 
-This repository is a standalone project and is separate from ADX-Dashboard-Library.
+This is a standalone Splunk project and is maintained separately from the
+Azure ADX Dashboard Library.
